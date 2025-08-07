@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengecekan Kelulusan - Anka</title>
+</head>
+<body>
+    <h1>Pengecekan Kelulusan</h1>
+    
+    <label for="nilai">Masukkan Nilai:</label>
+    <input type="number" id="nilai" required>
+    <br><br>
+    
+    <label for="ketidakhadiran">Jumlah Ketidakhadiran:</label>
+    <input type="number" id="ketidakhadiran" required>
+    <br><br>
+    
+    <button onclick="cekKelulusan()">Cek Kelulusan</button>
+
+    <script>
+        function cekKelulusan() {
+            const nilai = parseInt(document.getElementById('nilai').value);
+            const ketidakhadiran = parseInt(document.getElementById('ketidakhadiran').value);
+
+            if (nilai < 75 || ketidakhadiran > 5) {
+                alert("Anda tidak lulus");
+            } else {
+                alert("Anda lulus");
+            }
+        }
+    </script>
+</body>
+</html>
